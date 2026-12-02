@@ -1,7 +1,7 @@
 Line 1 in secondFile
-Line 2 in secondFile
+Line 2 updated on git_2
 Line 3 in secondFile
-Line 4 in secondFile
+Line 4 updated on git_2
 Line 5 in secondFile
 Line 6 in secondFile
 Line 7 in secondFile
