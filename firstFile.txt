@@ -1,7 +1,7 @@
 Line 1 v2 in firstFile
-Line 2
+Line 2 changed in folder2
 Line 3 v2 in firstFile
-Line 4
+Line 4 changed in folder2
 Line 5 v2 in firstFile
 Line 6
 Line 7 v2 in firstFile
